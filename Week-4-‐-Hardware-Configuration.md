@@ -9,7 +9,8 @@ Details: Connected and configured tactile buttons and the joystick with the ESP3
 Status: Not functioning.
 Details: Attempted to connect and configure the ILI9341 display using various configurations, including both the Adafruit libraries and TFT_eSPI library. Despite multiple efforts, the display fails to initialize properly.
 Symptoms: Display powers on briefly and turns off, diagnostic information shows non-standard values for power mode and other settings.
-## Next Step: Will acquire a new display module and retry the setup to rule out hardware issues.
+## Next Step: 
+Will acquire a new display module and retry the setup to rule out hardware issues.
 ## Summary:
 The tactile buttons and joystick have been successfully integrated with the ESP32, but the ILI9341 display is not functioning as expected. I’ve tried different configurations and libraries, and will now get a new display module to proceed with further testing.
 
